@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+     
+    <link href="https://fonts.google.com/specimen/League+Spartan">
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Social proof section</title>
+    <style>
+      *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      :root{
+        /* Primary Colors */
+        --very-dark-magenta:hsl(300, 43%, 22%);
+        --soft-pink:hsl(333, 80%, 67%);
+
+        /* Neutral Colors */
+        --Dark-grayish-magenta: hsl(303, 10%, 53%);
+        --Light-grayish-magenta: hsl(300, 24%, 96%)
+        --White: hsl(0, 0%, 100%)
+      }
+      img{
+        max-width: 100%;
+        display: block;
+      }
+      body{
+        background-color: var(--white);
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+      }
+
+      .top-pattern-bg,
+      .buttom-pattern-bg {
+        position: absolute;
+      }
+      .top-pattern-bg{
+        top: 0;
+        left: 0;
+      }
+      .buttom-pattern-bg{
+        right: 0;
+        top: 0;
+      }
+      .container{
+        max-width: 1200px;
+        margin: 1rem;
+      }
+      .top-section{
+        margin-bottom: 4rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15rem;
+      }
+      .top-section .left h1{
+        color: var(--very-dark-magenta);
+        font-size: 3.5rem;
+        margin-bottom: 2rem;
+        line-height: 1;
+      }
+      .top-section .left p{
+        color: var(--very-dark-magenta);
+        font-size: 1.15rem;
+        line-height: 1.3;
+      }
+      .top-section .right .item{
+        background-color: var(--Light-grayish-magenta);
+        color: var(--very-dark-magenta);
+        padding: 1rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        border-radius: 5rem;
+      }
+      .top-section .right .item:nth-child(1){
+        margin-left: -5rem;
+      } 
+      .top-section .right .item:nth-child(2){
+        margin-left: -2.5rem;
+      } 
+      .top-section .right .item .stars {
+        display: flex;
+        gap: .5rem;
+      }
+      .buttom-section .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; 
+        gap: 1.5rem;
+      }
+      .card{
+        background-color: var(--very-dark-magenta);
+        color: var(--Light-grayish-magenta);
+        padding: 2rem;
+        line-height: 1.3;
+        align-self: center;
+        border-radius: .5rem;
+      }
+      .card .person{
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .card .person img {
+        border-radius: 50%;
+        width: 50px;
+      }
+      .card .person .verified{
+        color: var(--soft-pink);
+      }
+      .card:nth-child(2){
+        margin-top: 2rem;
+      }
+      .card:nth-child(3){
+        margin-top: 4rem;
+      }
+      @media (max-width:1024px) {
+        .top-section{
+          gap: 6rem;
+        }
+      }
+      @media (max-width:768px) {
+        .top-section{
+          gap: 63rem 1rem;
+        }
+      }
+      .top-section {
+        text-align: center;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .top-section .right .item:nth-child(1) {
+        margin-left: initial;
+      }
+      .top-section .right .item:nth-child(2) {
+        margin-left: initial;
+      }
+      .top-section .right .item {
+        flex-direction: column;
+      }
+      .buttom-section .grid {
+        grid-template-columns: 1fr;
+      } 
+      .card:nth-child(2) {
+        margin-top: initial;
+      }
+      .card:nth-child(3) {
+        margin-top: initial;
+      }
+
+
+
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-section">
+        <div class="left">
+          <h1>10,000+ of our users love our products.</h1>
+          <p>We only provide great products combined with excellent customer service.
+    See what our satisfied customers are saying about our services.</p>
+        </div>
+        <div class="right">
+          <div class="item">
+            <div class="stars">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+            </div>
+            Rated 5 Stars in Reviews
+          </div>
+          <div class="items">
+            <div class="stars">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+            </div>
+            Rated 5 Stars in Report Guru
+          </div>
+          <div class="items">
+            <div class="stars">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+              <img src="images/icon-star.svg" alt="">
+            </div>
+            Rated 5 Stars in BestTech
+          </div>
+        </div>
+      </div>
+      <div class="buttom-section">
+        <div class="grid">
+          <div class="card">
+            <div class="person">
+              <img src="images/image-colton.jpg" alt="">
+              <div class="name">
+                <h3>Colton Smith</h3>
+                <p class="verified">Verified Buyer</p>
+              </div>
+            </div>
+            <p class="quote">"We needed the same printed design as the 
+            one we had ordered a week prior.Not only did they find the 
+            original order, but we also received it in time.
+            Excellent!"</p>
+          </div>
+
+          <div class="card">
+            <div class="person">
+              <img src="images/image-irene.jpg" alt="">
+              <div class="name">
+                <h3>Irene Roberts</h3>
+                <p class="verified">Verified Buyer</p>
+              </div>
+            </div>
+            <p class="quote">"Customer service is always excellent and 
+            very quick turn around. Completely delighted with the 
+            simplicity of the purchase and the speed of delivery."</p>
+          </div>
+
+          <div class="card">
+            <div class="person">
+              <img src="images/image-irene.jpg" alt="">
+              <div class="name">
+                <h3>Anne Wallace</h3>
+                <p class="verified">Verified Buyer</p>
+              </div>
+            </div>
+            <p class="quote">"Put an order with this company and can 
+            only praise them for the very high standard. Will definitely 
+            use them again and recommend them to everyone!"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="images/bg-pattern-top-desktop.svg" alt="" class="top-pattern-bg">
+    <img src="images/bg-pattern-buttom-desktop.svg" alt="" class="buttom-pattern-bg">
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div>
+  </body>
+</html>
